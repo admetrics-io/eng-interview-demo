@@ -22,6 +22,7 @@ init: ## init db and users
 	AIRFLOW_IMAGE_NAME=$(AIRFLOW_IMAGE_NAME) docker compose up airflow-init
 
 run: ## run airflow locally through compose
+	mkdir -p dags
 	AIRFLOW_IMAGE_NAME=$(AIRFLOW_IMAGE_NAME) docker compose up -d
 
 stop: ## stop airflow locally through compose
